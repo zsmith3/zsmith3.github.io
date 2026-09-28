@@ -23,6 +23,7 @@ layout: default
 
 Here is a list of my publications and preprints to date.
 
+- [2-colouring shift-chains](https://arxiv.org/abs/2609.31549), *submitted*
 - [Fractional clique decompositions in random hypergraphs](https://arxiv.org/abs/2609.29943) (with F. Joos), *submitted*
 - [Graph factors and powers of Hamilton cycles in the budget-constrained random graph process](https://arxiv.org/abs/2502.20870) (with A. Espuny Díaz, F. Garbe, and T. Naia), to appear in *RS&A*
 - [Conflict-free Hypergraph Matchings and Coverings](https://arxiv.org/abs/2407.18144) (with F. Joos and D. Mubayi), **Combinatorics, Probability and Computing** 35 (2026), no. 2, 230-254.
