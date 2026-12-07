@@ -9,7 +9,7 @@ layout: default
         <h1>About Me</h1>
 
         <p>
-            I am a PhD student under the supervision of <a href="https://web.ifi.uni-heidelberg.de/tcs/joos">Felix Joos</a> in <a href="https://web.ifi.uni-heidelberg.de/tcs/smith">Heidelberg</a>, hoping to defend at the end of 2026.
+            I studied for my PhD under the supervision of <a href="https://web.ifi.uni-heidelberg.de/tcs/joos">Felix Joos</a> in <a href="https://web.ifi.uni-heidelberg.de/tcs/smith">Heidelberg</a> and defended in December 2026.
             I'm interested in extremal and probabilistic combinatorics, especially random graphs and processes, as well as their application to combinatorial problems such as embedding, colouring, and decompositions.
             Before coming to Heidelberg, I obtained my undergraduate and Masters degrees at the University of Cambridge.
         </p>
@@ -25,8 +25,8 @@ Here is a list of my publications and preprints to date.
 
 - [2-colouring shift-chains](https://arxiv.org/abs/2609.31549), *submitted*
 - [Fractional clique decompositions in random hypergraphs](https://arxiv.org/abs/2609.29943) (with F. Joos), to appear in **SODA27**
-- [Graph factors and powers of Hamilton cycles in the budget-constrained random graph process](https://arxiv.org/abs/2502.20870) (with A. Espuny Díaz, F. Garbe, and T. Naia), to appear in **Random Structures & Algorithms**. (an extended abstract appeared in **EuroCOMB 2025**, 438-444).
-- [Conflict-free Hypergraph Matchings and Coverings](https://arxiv.org/abs/2407.18144) (with F. Joos and D. Mubayi), **Combinatorics, Probability and Computing** 35 (2026), no. 2, 230-254.
+- [Graph factors and powers of Hamilton cycles in the budget-constrained random graph process](https://doi.org/10.1002/rsa.70107) (with A. Espuny Díaz, F. Garbe, and T. Naia), **Random Structures & Algorithms** 69 (2026), no. 4, e70107 (an extended abstract appeared in **EuroCOMB 2025**, 438-444).
+- [Conflict-free Hypergraph Matchings and Coverings](https://doi.org/10.1017/S0963548325100291) (with F. Joos and D. Mubayi), **Combinatorics, Probability and Computing** 35 (2026), no. 2, 230-254.
 
 # Teaching
 
@@ -46,6 +46,7 @@ If you'd be interested in giving a talk, please get in touch!
 
 I have given the following talks.
 
+| November 2026 | Kolkom (contributed talk) |
 | July 2026 | British Combinatorial Conference (contributed talk) |
 | January 2026 | Rényi Institute Drafting Workshop |
 | November 2025 | Kolkom (contributed talk) |
